@@ -1,0 +1,10 @@
+# student-management-app/docker-compose.yml
+version: '3'
+services:
+  mongodb:
+    image: mongo:latest
+    container_name: student-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - [cite_start]./backend/mongodbdata:/data/db # Lưu trữ dữ liệu DB [cite: 41]

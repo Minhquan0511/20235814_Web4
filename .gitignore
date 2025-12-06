@@ -1,0 +1,32 @@
+# Tệp .gitignore
+# Nằm trong thư mục gốc của dự án (student-management-app/)
+
+### 1. Dữ liệu và Docker ###
+# Dữ liệu MongoDB được mount từ Docker, KHÔNG được push
+/backend/mongodbdata/ 
+
+# Loại trừ các file cache và build của Docker
+*.swp
+*.bak
+
+### 2. Thư mục Phụ thuộc (Dependencies) ###
+# Các gói được cài đặt tự động từ npm/yarn (cần tránh push)
+/backend/node_modules
+/frontend/node_modules
+
+### 3. Tệp Cấu hình và Môi trường (Environment) ###
+# Các tệp chứa khóa bí mật, API key, và biến môi trường
+*.env
+.env.local
+.env.development.local
+.env.production.local
+
+### 4. Tệp Sinh ra từ React ###
+# Thư mục chứa bản build cuối cùng của Frontend
+/frontend/build
+/frontend/dist 
+
+### 5. Cache và Tệp Hệ thống ###
+npm-debug.log*
+yarn-error.log
+.DS_Store # Tệp hệ thống của Mac OS
